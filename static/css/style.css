@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.container {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.container .container-item {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.container .container-item:last-child {
+    border-bottom: none;
+}
+
+.container .container-item .container-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.container .container-item .container-info .container-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.container .container-item .container-info .container-status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.container .container-item .container-info .container-status.running {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.container .container-item .container-info .container-status.exited {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.container .container-item .container-ports {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.container .container-item .container-created {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.container .container-item .container-volumes {
+    font-size: 14px;
+    color: #666;
+}
+
+.container .container-item .container-volumes .volume {
+    margin-bottom: 5px;
+}
+
+.container .container-item .container-volumes .volume:last-child {
+    margin-bottom: 0;
+}

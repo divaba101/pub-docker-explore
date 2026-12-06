@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+
+# Builds
+dist/
+build/
+
+# Logs & état local
+*.log
+*.pid
+*.bak
+*.status
+project_state.json
+
+# Éditeurs / OS
+.DS_Store
+.idea/
+.vscode/
+
